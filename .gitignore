@@ -1,0 +1,11 @@
+# Ignore compiled files and large binaries
+/dist
+*.exe
+*.spec
+
+# Ignore Python virtual environment
+/venv
+/.venv
+
+# Ignore IDE files
+/.idea
